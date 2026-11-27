@@ -2,7 +2,7 @@
 
 <a href="https://linkedin.com/in/vicky92727" target="_blank">![alt text](https://github.com/whafeez/whafeez/blob/main/images/waqas.png) </a>
 
-I am from Lahore, Pakistan. Working in Dubai UAE at Almosafer (Part of Seera Group). Having over 8+ years of experience with PHP(Larvel,Symphony) and 1+ Years with Python(Django).
+I am from Lahore, Pakistan. Working in Dubai UAE at Almosafer (Part of Seera Group). Having over 8+ years of experience with PHP(Larvel,Symphony) and 3+ Years with Python(Django, Fast APi).
 - 🔭 I’m currently working on Laravel, Lumen, php and python
 - 🌱 I’m currently learning data structure and algorithms.
 - 🤝 I’m looking to collaborate on AI, python and php projects.
